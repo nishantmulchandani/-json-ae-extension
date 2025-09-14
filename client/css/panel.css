@@ -1,0 +1,19 @@
+html,body{height:100%;margin:0;background:#1e1e1e;color:#e0e0e0;
+          font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+          display:flex;align-items:center;justify-content:center;}
+#root{width:100%;text-align:center;}
+.container{max-width:400px;padding:20px;}
+h2{margin:0 0 8px;font-weight:600;font-size:20px;color:#fff;}
+p{margin:6px 0 20px;font-size:14px;color:#ccc;}
+.import-section{margin:20px 0;}
+.file-info{margin:10px 0;padding:8px;background:#2a2a2a;border-radius:4px;
+           font-size:12px;color:#aaa;min-height:20px;}
+.status{margin:20px 0;font-size:14px;}
+.error{color:#f66;}
+.success{color:#6f6;}
+.button{display:inline-block;padding:12px 20px;margin:8px;
+        background:#00adee;border:none;border-radius:4px;color:#fff;font-weight:600;
+        cursor:pointer;transition:all .15s;font-size:14px;}
+.button:hover{background:#0099cc;}
+.button[disabled]{opacity:.4;cursor:not-allowed;background:#555;}
+.button[disabled]:hover{background:#555;}

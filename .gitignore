@@ -1,0 +1,36 @@
+# CEP Extension specific
+*.zxp
+*.p12
+certificate.*
+
+# Development files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Adobe specific
+*.aep.bak
+*.prproj.bak

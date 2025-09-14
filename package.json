@@ -1,0 +1,40 @@
+{
+  "name": "bodymovin-importer",
+  "version": "1.0.0",
+  "description": "Adobe After Effects CEP extension for importing Lottie JSON animations",
+  "main": "client/index.html",
+  "scripts": {
+    "build": "echo 'CEP extension - no build required'",
+    "package": "echo 'Use ZXP packager to create distribution'",
+    "install-dev": "echo 'Copy to CEP extensions folder for development'"
+  },
+  "keywords": [
+    "adobe",
+    "after-effects",
+    "cep",
+    "extension",
+    "lottie",
+    "bodymovin",
+    "animation"
+  ],
+  "author": "PAMA Team",
+  "license": "MIT",
+  "cep": {
+    "id": "com.bodymovin.importer",
+    "version": "1.0.0",
+    "hosts": [
+      {
+        "name": "AEFT",
+        "version": "[15.0,99.9]"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/bodymovin-importer"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/bodymovin-importer/issues"
+  },
+  "homepage": "https://github.com/your-username/bodymovin-importer#readme"
+}
